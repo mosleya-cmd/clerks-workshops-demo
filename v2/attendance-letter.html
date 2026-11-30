@@ -42,6 +42,7 @@
   .btn-outline{background:transparent;color:var(--red)} .btn-outline:hover{background:var(--red);color:#fff}
   button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
   .status{min-height:1.4em;font-size:.95rem;color:var(--ink-2)}
+  .dl{font-size:.95rem;margin:.75rem 0 0;padding-top:.75rem;border-top:1px solid var(--rule)} .dl a{color:var(--red);font-weight:700}
   .letter{background:var(--paper);border:1px solid var(--rule);padding:clamp(20px,4vw,48px);font-family:var(--serif);font-size:1rem;line-height:1.7}
   .letter p{margin:0 0 1rem} .letter ul{margin:0 0 1rem;padding-left:1.25rem} .letter li{margin:.25rem 0}
   .fill{background:var(--warm);border-bottom:1px dashed #c9a43a;padding:0 .15em}
@@ -60,7 +61,7 @@
 </head>
 <body>
 <div class="cx-preview-bar" role="region" aria-label="Sample notice">
-  <span><strong>Sample, version 2</strong> &middot; supervisor approval letter &middot; on the live site this would be a page or a Word/PDF download &middot; placeholders in [brackets]</span>
+  <span><strong>Sample, version 2</strong> &middot; supervisor approval letter &middot; on the live site the Word download is the version that works in WordPress &middot; placeholders in [brackets]</span>
   <a href="index.html">&larr; Back to the workshop series</a>
 </div>
 
@@ -115,6 +116,7 @@
         <button type="button" class="btn-outline" id="print">Print or save as PDF</button>
       </div>
       <p class="status" id="status" role="status" aria-live="polite"></p>
+      <p class="dl">Prefer Word? <a href="files/supervisor-approval-letter.docx" download>Download the Word version</a> (.docx, 31 KB). Fill in the gray boxes, pick your workshop and the date, then send or print it.</p>
     </form>
 
     <article class="letter" id="letter" aria-label="Letter preview">
